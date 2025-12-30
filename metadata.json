@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Prisma IA Pro V3.0",
+  "description": "Robô de análise de opções binárias com IA Vision e estratégia T-10s.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
